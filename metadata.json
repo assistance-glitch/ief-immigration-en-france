@@ -1,0 +1,6 @@
+{
+  "name": "IEF Immigration en France",
+  "description": "Association loi 1901 d'accompagnement juridique et administratif pour les démarches de séjour, visas, autorisations de travail et naturalisation en France.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
